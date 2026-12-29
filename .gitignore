@@ -1,0 +1,109 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+
+# Testing and code quality
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.ppk
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+secrets/
+
+# Runtime data
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*-wal
+*.sqlite*-shm
+/runs/
+/results/
+/artifacts/
+/evidence/raw/
+
+# Offline dependencies and local model files
+/wheelhouse/
+/weights/
+/model-cache/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Network traffic captures
+/captures/
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.pcap.zst
+*.pcapng.zst
+*.cap.gz
+*.cap.zst
+
+# Local deployment configuration
+*.local.yml
+*.local.yaml
+*.local.toml
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# Local exports and temporary files
+/docs/*.zip
+*.tmp
+*.bak
+*.orig
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local engineering instructions
+AGENTS.md
+
+# Private research and deployment planning
+/docs/ai/
+/docs/deployment/
